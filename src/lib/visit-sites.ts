@@ -12,6 +12,7 @@ export const TRACKED_SITES: TrackedSite[] = [
   { slug: "familyflow", label: "FamilyFlow", origins: ["https://familyflow.ashurose.com", "https://family-wall-calendar.vercel.app"] },
   { slug: "ashurose", label: "Ashurose", origins: ["https://ashurose.com", "https://www.ashurose.com", "https://ashurose.vercel.app"] },
   { slug: "hinterviewer", label: "Hinterviewer-X", origins: ["https://hinterviewer-x.vercel.app"] },
+  { slug: "rha-prototype", label: "RHA prototype", origins: ["https://rha-prototype.vercel.app", "https://rha-prototype-rosenau-productions.vercel.app"] },
   // Games with a public web build. Console-only (Batocera) and login-protected builds are not tracked.
   { slug: "belt-command", label: "Belt Command", origins: ["https://belt-command.vercel.app"] },
   { slug: "family-feud", label: "Family Feud", origins: ["https://family-feud-9paz.onrender.com"] },
